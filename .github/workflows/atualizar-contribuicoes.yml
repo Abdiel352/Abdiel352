@@ -34,5 +34,6 @@ jobs:
           git add assets/contribuicoes-por-ano.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: atualizar gráfico de contribuições"
+            git pull --rebase origin main
             git push
           fi
